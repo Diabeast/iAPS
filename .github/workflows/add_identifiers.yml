@@ -11,7 +11,7 @@ jobs:
 
   identifiers:
     needs: validate
-    runs-on: ${{ (vars.USE_XCODE_26 == 'true' || vars.USE_XCODE_26 == '1' || vars.USE_XCODE_26 == 'yes') && 'macos-26' || 'xcode-27' }}
+    runs-on: ${{ (vars.USE_XCODE_26 == 'true' || vars.USE_XCODE_26 == '1' || vars.USE_XCODE_26 == 'yes') && 'macos-26-intel' || 'xcode-27' }}
     steps:
       
       # Checks-out the repo
